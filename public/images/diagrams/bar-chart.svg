@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220">
+  <rect width="460" height="220" rx="14" fill="#f5f4f8" stroke="#dad9f5" stroke-width="2"/>
+  <text x="20" y="28" font-family="sans-serif" font-size="13" font-weight="600" fill="#211e3d">Monthly Production Distribution (Units in Thousands)</text>
+  <line x1="55" y1="180" x2="420" y2="180" stroke="#211e3d" stroke-width="2"/>
+  <line x1="55" y1="50" x2="55" y2="180" stroke="#211e3d" stroke-width="2"/>
+  <rect x="85" y="110" width="45" height="70" rx="4" fill="#8d86d8"/>
+  <text x="95" y="104" font-family="sans-serif" font-size="12" font-weight="600" fill="#211e3d">35</text>
+  <text x="94" y="198" font-family="sans-serif" font-size="12" fill="#534f68">Jan</text>
+  <rect x="165" y="90" width="45" height="90" rx="4" fill="#4b42b2"/>
+  <text x="175" y="84" font-family="sans-serif" font-size="12" font-weight="600" fill="#211e3d">45</text>
+  <text x="174" y="198" font-family="sans-serif" font-size="12" fill="#534f68">Feb</text>
+  <rect x="245" y="70" width="45" height="110" rx="4" fill="#211e3d"/>
+  <text x="255" y="64" font-family="sans-serif" font-size="12" font-weight="600" fill="#211e3d">55</text>
+  <text x="254" y="198" font-family="sans-serif" font-size="12" fill="#534f68">Mar</text>
+  <rect x="325" y="100" width="45" height="80" rx="4" fill="#8d86d8"/>
+  <text x="335" y="94" font-family="sans-serif" font-size="12" font-weight="600" fill="#211e3d">40</text>
+  <text x="334" y="198" font-family="sans-serif" font-size="12" fill="#534f68">Apr</text>
+</svg>
