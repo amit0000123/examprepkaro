@@ -26,22 +26,19 @@ export function useAppContext() {
 }
 
 export function BrandLogo({ size = "md" }: { size?: "sm" | "md" | "lg" }) {
-  const iconCls = size === "lg" ? "w-9 h-9" : size === "sm" ? "w-6 h-6" : "w-7 h-7";
+  const iconCls = size === "lg" ? "w-11 h-11" : size === "sm" ? "w-7 h-7" : "w-9 h-9";
   const textCls = size === "lg" ? "text-2xl" : size === "sm" ? "text-base" : "text-lg";
   return (
     <span className="inline-flex items-center gap-2.5">
-      <svg viewBox="0 0 36 36" className={iconCls} aria-hidden="true">
-        <circle cx="18" cy="18" r="16" fill="#22c55e" />
-        <path d="M18 2 A16 16 0 0 0 2.5 22 L18 18 Z" fill="#f39129" />
-        <path
-          d="M11 18.5 L15.8 23.2 L25.5 13.5"
-          fill="none"
-          stroke="#ffffff"
-          strokeWidth="3.2"
-          strokeLinecap="round"
-          strokeLinejoin="round"
+      <span className={`${iconCls} rounded-full bg-white p-0.5 border border-[var(--border-subtle)] shadow-xs overflow-hidden shrink-0 inline-flex items-center justify-center`}>
+        <img
+          src="/images/logo.jpg"
+          alt="ExamPrepKaro A+ Logo"
+          width={44}
+          height={44}
+          className="w-full h-full object-contain rounded-full"
         />
-      </svg>
+      </span>
       <span className={`${textCls} font-bold tracking-tight`}>
         <span className="text-[var(--ink-primary)]">ExamPrep</span>
         <span className="text-[#f39129]">Karo</span>

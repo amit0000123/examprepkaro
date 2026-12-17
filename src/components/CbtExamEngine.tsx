@@ -286,9 +286,13 @@ export function CbtExamEngine({
       <header className="sticky top-0 z-30 border-b border-[var(--border-subtle)] bg-[var(--surface-card)] px-4 sm:px-6 py-3">
         <div className="mx-auto max-w-[82rem] flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-3 min-w-0">
-            <svg viewBox="0 0 24 24" className="w-5 h-5 text-[#211e3d] dark:text-[#aba4f7] shrink-0" aria-hidden="true">
-              <path d="M12 2L14.6 9.4L22 12L14.6 14.6L12 22L9.4 14.6L2 12L9.4 9.4L12 2Z" fill="currentColor" />
-            </svg>
+            <img
+              src="/images/logo.jpg"
+              alt="ExamPrepKaro Logo"
+              width={28}
+              height={28}
+              className="w-7 h-7 rounded-full bg-white object-contain border border-[var(--border-subtle)] shrink-0"
+            />
             <div className="min-w-0">
               <h1 className="font-semibold text-sm sm:text-base truncate">
                 {lang === "hi" && test.title_hi ? test.title_hi : test.title_en}
